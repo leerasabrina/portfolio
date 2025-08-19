@@ -1,12 +1,30 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# Sabrina Hossain Lira – Frontend Developer
+live link:https://regal-treacle-b8e9b9.netlify.app/
+MERN Stack Developer | React, Node.js, Express.js, MongoDB  
 
-Currently, two official plugins are available:
+📞 +8801990983050 | ✉️ lsabrinahossain@gmail.com | 📍 Dhaka, Bangladesh  
+ [Portfolio](live link:https://regal-treacle-b8e9b9.netlify.app/) | [LinkedIn](https://www.linkedin.com/in/sabrinahossainlira/)  
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## Expanding the ESLint configuration
+## Projects
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+**1. Readify – Online Book Platform**  
+🔗 [Live](https://vocal-melomakarona-d5383e.netlify.app) | [Client](https://github.com/leerasabrina/readify_site) | [Server](https://github.com/leerasabrina/readify_server)  
+Add/read books, upvote favorites, search & filter, responsive UI.  
+**Tech:** React, TailwindCSS, Node.js, Express.js, MongoDB  
+
+**2. VeggieHut – Online Vegetable Marketplace**  
+🔗 [Live](https://spectacular-hamster-636913.netlify.app) | [Client](https://github.com/leerasabrina/veggie_client) | [Server](https://github.com/leerasabrina/veggie_server)  
+Buy vegetables via Stripe, vendor product management, watchlist.  
+**Tech:** React, TailwindCSS, Node.js, Express.js, MongoDB, Stripe  
+
+**3. SkillHunt – Freelancing Platform**  
+🔗 [Live](https://dancing-pie-6c5e2d.netlify.app) | [Client](https://github.com/leerasabrina/freelancer_client_side) | [Server](https://github.com/leerasabrina/freelancer_server_side)  
+Post tasks, connect with freelancers, efficient task management.  
+**Tech:** React, TailwindCSS, Node.js, Express.js, MongoDB  
+
+---
+
+*Explore my projects and connect to see more!*
